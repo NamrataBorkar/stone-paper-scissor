@@ -26,22 +26,6 @@ Features
 
 --------------------------------------------------
 
-Project Structure
-
-stone-paper-scissor
-│
-├── index.html
-├── style.css
-├── app.js
-├── .gitignore
-└── images
-    ├── rock.png
-    ├── paper.png
-    ├── scissors.png
-    └── background.jpg
-
---------------------------------------------------
-
 How to Run Locally
 
 1. Clone the repository:
@@ -59,11 +43,4 @@ Future Improvements
 - Improve mobile responsiveness
 - Add animations for win and lose states
 
---------------------------------------------------
 
-Author
-Namrata Borkar
-
---------------------------------------------------
-
-If you like this project, don’t forget to star the repository ⭐
