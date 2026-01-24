@@ -38,7 +38,6 @@ How to Run Locally
 --------------------------------------------------
 
 Future Improvements
-- Add sound effects
 - Add a reset game button
 - Improve mobile responsiveness
 - Add animations for win and lose states
